@@ -1,0 +1,1160 @@
+{
+    "mysql-php8.3": {
+        "plain": {
+            "sweep": {
+                "records": [
+                    "50135:520932c1d1fbdcbeb613c7bd0df0f797311a7ade6a44248700ccae0407072c39"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:520932c1d1fbdcbeb613c7bd0df0f797311a7ade6a44248700ccae0407072c39"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "twohuge": {
+            "sweep": {
+                "records": [
+                    "100133:337db7681aba460fee02a8a7e2f0afba9292d8685f6bc0c69fdd88ae81beee30"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "100133:337db7681aba460fee02a8a7e2f0afba9292d8685f6bc0c69fdd88ae81beee30"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "hugeandmedium": {
+            "sweep": {
+                "records": [
+                    "979327:366fc18681af35eec7b458f3cc501dc69bee926c374c167fbfe289ebe5ed3b03"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "979327:366fc18681af35eec7b458f3cc501dc69bee926c374c167fbfe289ebe5ed3b03"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonobject": {
+            "sweep": {
+                "records": [
+                    "135:1b4bfb8620c7e6e680066cca3192ca918bcf9d838f45dc4323e43dc8d09b50d5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "135:1b4bfb8620c7e6e680066cca3192ca918bcf9d838f45dc4323e43dc8d09b50d5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonarray": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsontrailingspace": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonleadingspace": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonspaceinside": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "truexnotjson": {
+            "sweep": {
+                "records": [
+                    "50135:057e1167b4f726c3b7e5633ff45677eca5c31795bf34d56632a05d5ab0fd9ef7"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:057e1167b4f726c3b7e5633ff45677eca5c31795bf34d56632a05d5ab0fd9ef7"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "numeric": {
+            "sweep": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            },
+            "lane": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            }
+        },
+        "numeric2mib": {
+            "sweep": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            },
+            "lane": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            }
+        },
+        "digitsthenletter": {
+            "sweep": {
+                "records": [
+                    "50135:11eb575fa483c8aadaccf1f49f4c325e2fa721dbbf2031e173546384b14f1e7d"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:11eb575fa483c8aadaccf1f49f4c325e2fa721dbbf2031e173546384b14f1e7d"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "atcap": {
+            "sweep": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "overcap": {
+            "sweep": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "twobytechars": {
+            "sweep": {
+                "records": [
+                    "100135:e719cc603e42525484d683c6e8da597665221c23dd6d562e5531b4c293b6b98e"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "100135:e719cc603e42525484d683c6e8da597665221c23dd6d562e5531b4c293b6b98e"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "emojiundercap": {
+            "sweep": {
+                "records": [
+                    "200135:938c1f85cc9eff50a28dd26e237a1a05db092703f393f17e5f8a67ea92800504"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "200135:938c1f85cc9eff50a28dd26e237a1a05db092703f393f17e5f8a67ea92800504"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "binary": {
+            "sweep": {
+                "records": [
+                    "57092:d99c5dd6456d8017f841709bf39336fdbacee4f220278edab416a013557bb58c"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "57092:d99c5dd6456d8017f841709bf39336fdbacee4f220278edab416a013557bb58c"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "nullandempty": {
+            "sweep": {
+                "records": [
+                    "135:502cec2b9a0ba2b6882eb5862e6cbeb5a5eea875cb60038f08010198464a5304"
+                ],
+                "logs": []
+            },
+            "lane": {
+                "records": [
+                    "135:502cec2b9a0ba2b6882eb5862e6cbeb5a5eea875cb60038f08010198464a5304"
+                ],
+                "logs": []
+            }
+        },
+        "bbcode": {
+            "sweep": {
+                "records": [
+                    "50135:bf2bf20403d7b4659b2cb84e3fdacf4706db955c76cb2f7ba2912ef6c79820e5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:bf2bf20403d7b4659b2cb84e3fdacf4706db955c76cb2f7ba2912ef6c79820e5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "bracketnotjson": {
+            "sweep": {
+                "records": [
+                    "50135:b11533eca715483b2777a1ad1a04b102973e522fe94b18915e2cb1d550664417"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:b11533eca715483b2777a1ad1a04b102973e522fe94b18915e2cb1d550664417"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonwhitespace2mib": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "huge2mibplain": {
+            "sweep": {
+                "records": [
+                    "50135:e29a90de24fc1562acbf767d729ffa1d55a3e0acb98cf7076ba1477c739c10bc"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:e29a90de24fc1562acbf767d729ffa1d55a3e0acb98cf7076ba1477c739c10bc"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        }
+    },
+    "postgres-php8.1": {
+        "plain": {
+            "sweep": {
+                "records": [
+                    "50135:520932c1d1fbdcbeb613c7bd0df0f797311a7ade6a44248700ccae0407072c39"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:520932c1d1fbdcbeb613c7bd0df0f797311a7ade6a44248700ccae0407072c39"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "twohuge": {
+            "sweep": {
+                "records": [
+                    "100133:337db7681aba460fee02a8a7e2f0afba9292d8685f6bc0c69fdd88ae81beee30"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "100133:337db7681aba460fee02a8a7e2f0afba9292d8685f6bc0c69fdd88ae81beee30"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "hugeandmedium": {
+            "sweep": {
+                "records": [
+                    "979327:366fc18681af35eec7b458f3cc501dc69bee926c374c167fbfe289ebe5ed3b03"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "979327:366fc18681af35eec7b458f3cc501dc69bee926c374c167fbfe289ebe5ed3b03"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonobject": {
+            "sweep": {
+                "records": [
+                    "135:1b4bfb8620c7e6e680066cca3192ca918bcf9d838f45dc4323e43dc8d09b50d5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "135:1b4bfb8620c7e6e680066cca3192ca918bcf9d838f45dc4323e43dc8d09b50d5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonarray": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsontrailingspace": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonleadingspace": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonspaceinside": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "truexnotjson": {
+            "sweep": {
+                "records": [
+                    "50135:057e1167b4f726c3b7e5633ff45677eca5c31795bf34d56632a05d5ab0fd9ef7"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:057e1167b4f726c3b7e5633ff45677eca5c31795bf34d56632a05d5ab0fd9ef7"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "numeric": {
+            "sweep": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            },
+            "lane": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            }
+        },
+        "numeric2mib": {
+            "sweep": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            },
+            "lane": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            }
+        },
+        "digitsthenletter": {
+            "sweep": {
+                "records": [
+                    "50135:11eb575fa483c8aadaccf1f49f4c325e2fa721dbbf2031e173546384b14f1e7d"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:11eb575fa483c8aadaccf1f49f4c325e2fa721dbbf2031e173546384b14f1e7d"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "atcap": {
+            "sweep": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "overcap": {
+            "sweep": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "twobytechars": {
+            "sweep": {
+                "records": [
+                    "100135:e719cc603e42525484d683c6e8da597665221c23dd6d562e5531b4c293b6b98e"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "100135:e719cc603e42525484d683c6e8da597665221c23dd6d562e5531b4c293b6b98e"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "emojiundercap": {
+            "sweep": {
+                "records": [
+                    "200135:938c1f85cc9eff50a28dd26e237a1a05db092703f393f17e5f8a67ea92800504"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "200135:938c1f85cc9eff50a28dd26e237a1a05db092703f393f17e5f8a67ea92800504"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "binary": {
+            "sweep": {
+                "records": [
+                    "129102:27051cb729b3f10c3bdbaef18c1791f449b3d69a850ebbe01f9a218a6b87a998"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "129102:27051cb729b3f10c3bdbaef18c1791f449b3d69a850ebbe01f9a218a6b87a998"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "nullandempty": {
+            "sweep": {
+                "records": [
+                    "135:502cec2b9a0ba2b6882eb5862e6cbeb5a5eea875cb60038f08010198464a5304"
+                ],
+                "logs": []
+            },
+            "lane": {
+                "records": [
+                    "135:502cec2b9a0ba2b6882eb5862e6cbeb5a5eea875cb60038f08010198464a5304"
+                ],
+                "logs": []
+            }
+        },
+        "bbcode": {
+            "sweep": {
+                "records": [
+                    "50135:bf2bf20403d7b4659b2cb84e3fdacf4706db955c76cb2f7ba2912ef6c79820e5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:bf2bf20403d7b4659b2cb84e3fdacf4706db955c76cb2f7ba2912ef6c79820e5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "bracketnotjson": {
+            "sweep": {
+                "records": [
+                    "50135:b11533eca715483b2777a1ad1a04b102973e522fe94b18915e2cb1d550664417"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:b11533eca715483b2777a1ad1a04b102973e522fe94b18915e2cb1d550664417"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonwhitespace2mib": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "huge2mibplain": {
+            "sweep": {
+                "records": [
+                    "50135:e29a90de24fc1562acbf767d729ffa1d55a3e0acb98cf7076ba1477c739c10bc"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:e29a90de24fc1562acbf767d729ffa1d55a3e0acb98cf7076ba1477c739c10bc"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        }
+    },
+    "mysql-php7.4": {
+        "plain": {
+            "sweep": {
+                "records": [
+                    "50135:520932c1d1fbdcbeb613c7bd0df0f797311a7ade6a44248700ccae0407072c39"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:520932c1d1fbdcbeb613c7bd0df0f797311a7ade6a44248700ccae0407072c39"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "twohuge": {
+            "sweep": {
+                "records": [
+                    "100133:337db7681aba460fee02a8a7e2f0afba9292d8685f6bc0c69fdd88ae81beee30"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "100133:337db7681aba460fee02a8a7e2f0afba9292d8685f6bc0c69fdd88ae81beee30"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "hugeandmedium": {
+            "sweep": {
+                "records": [
+                    "979327:366fc18681af35eec7b458f3cc501dc69bee926c374c167fbfe289ebe5ed3b03"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "979327:366fc18681af35eec7b458f3cc501dc69bee926c374c167fbfe289ebe5ed3b03"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonobject": {
+            "sweep": {
+                "records": [
+                    "135:1b4bfb8620c7e6e680066cca3192ca918bcf9d838f45dc4323e43dc8d09b50d5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "135:1b4bfb8620c7e6e680066cca3192ca918bcf9d838f45dc4323e43dc8d09b50d5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonarray": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsontrailingspace": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonleadingspace": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonspaceinside": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "truexnotjson": {
+            "sweep": {
+                "records": [
+                    "50135:057e1167b4f726c3b7e5633ff45677eca5c31795bf34d56632a05d5ab0fd9ef7"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:057e1167b4f726c3b7e5633ff45677eca5c31795bf34d56632a05d5ab0fd9ef7"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "numeric": {
+            "sweep": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            },
+            "lane": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            }
+        },
+        "numeric2mib": {
+            "sweep": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            },
+            "lane": {
+                "records": [],
+                "logs": [
+                    "oversize {\"rowid\":\"1\",\"capbytes\":1048576}"
+                ]
+            }
+        },
+        "digitsthenletter": {
+            "sweep": {
+                "records": [
+                    "50135:11eb575fa483c8aadaccf1f49f4c325e2fa721dbbf2031e173546384b14f1e7d"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:11eb575fa483c8aadaccf1f49f4c325e2fa721dbbf2031e173546384b14f1e7d"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "atcap": {
+            "sweep": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "overcap": {
+            "sweep": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:2821b58459334a0a5e94032b2c48c432acdde88f28bf78b6fa1dfdb6ea29e153"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "twobytechars": {
+            "sweep": {
+                "records": [
+                    "100135:e719cc603e42525484d683c6e8da597665221c23dd6d562e5531b4c293b6b98e"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "100135:e719cc603e42525484d683c6e8da597665221c23dd6d562e5531b4c293b6b98e"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "emojiundercap": {
+            "sweep": {
+                "records": [
+                    "200135:938c1f85cc9eff50a28dd26e237a1a05db092703f393f17e5f8a67ea92800504"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "200135:938c1f85cc9eff50a28dd26e237a1a05db092703f393f17e5f8a67ea92800504"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "binary": {
+            "sweep": {
+                "records": [
+                    "129102:27051cb729b3f10c3bdbaef18c1791f449b3d69a850ebbe01f9a218a6b87a998"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "129102:27051cb729b3f10c3bdbaef18c1791f449b3d69a850ebbe01f9a218a6b87a998"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "nullandempty": {
+            "sweep": {
+                "records": [
+                    "135:502cec2b9a0ba2b6882eb5862e6cbeb5a5eea875cb60038f08010198464a5304"
+                ],
+                "logs": []
+            },
+            "lane": {
+                "records": [
+                    "135:502cec2b9a0ba2b6882eb5862e6cbeb5a5eea875cb60038f08010198464a5304"
+                ],
+                "logs": []
+            }
+        },
+        "bbcode": {
+            "sweep": {
+                "records": [
+                    "50135:bf2bf20403d7b4659b2cb84e3fdacf4706db955c76cb2f7ba2912ef6c79820e5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:bf2bf20403d7b4659b2cb84e3fdacf4706db955c76cb2f7ba2912ef6c79820e5"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "bracketnotjson": {
+            "sweep": {
+                "records": [
+                    "50135:b11533eca715483b2777a1ad1a04b102973e522fe94b18915e2cb1d550664417"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:b11533eca715483b2777a1ad1a04b102973e522fe94b18915e2cb1d550664417"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "jsonwhitespace2mib": {
+            "sweep": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "137:4abaf2105cbd28e89e4610acd74f3b95d99fe511adf8f416593d1bd3fa4e3a45"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        },
+        "huge2mibplain": {
+            "sweep": {
+                "records": [
+                    "50135:e29a90de24fc1562acbf767d729ffa1d55a3e0acb98cf7076ba1477c739c10bc"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            },
+            "lane": {
+                "records": [
+                    "50135:e29a90de24fc1562acbf767d729ffa1d55a3e0acb98cf7076ba1477c739c10bc"
+                ],
+                "logs": [
+                    "shortened {\"rowid\":\"1\",\"capbytes\":1048576,\"shortenedtochars\":50000}"
+                ]
+            }
+        }
+    }
+}
